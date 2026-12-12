@@ -4,10 +4,6 @@ minecraft:
     tag: "java8"
     pullPolicy: IfNotPresent
 
-  resources:
-    requests:
-      cpu: 1
-
   minecraftServer:
     version: "1.12.2"
     memory: 8G
