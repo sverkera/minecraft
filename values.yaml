@@ -13,6 +13,7 @@ minecraft:
     motd: "Welcome to Grace's Minecraft server!"
     # A comma-separated list of player names who should be admins.
     ops: "grace"
+    levelName: "world-test"
 
     ## The type of Minecraft server to run, check for related settings below
     ## Common types: "VANILLA", "FABRIC", "FORGE", "SPIGOT", "BUKKIT", "PAPER",
