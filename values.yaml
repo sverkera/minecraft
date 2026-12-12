@@ -31,6 +31,10 @@ minecraft:
       excludeMods: 
         - minemenu
 
+    rcon:
+      enabled: true
+      port: 25575
+
   persistence:
     dataDir:
       enabled: true
