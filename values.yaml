@@ -7,6 +7,7 @@ minecraft:
   minecraftServer:
     version: "1.12.2"
     memory: 8G
+    jvmOpts: "-Xss4m"
     eula: "TRUE"
     # Message of the Day
     motd: "Welcome to Grace's Minecraft server!"
@@ -34,7 +35,7 @@ minecraft:
     rcon:
       enabled: true
       port: 25575
-
+  
   persistence:
     dataDir:
       enabled: true
